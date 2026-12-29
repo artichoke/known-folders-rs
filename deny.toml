@@ -1,5 +1,7 @@
 [advisories]
 ignore = []
+# Preserve the all-dependency scope used by cargo-deny 0.20.2.
+unmaintained = "all"
 
 [licenses]
 allow = [
